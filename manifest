@@ -251,6 +251,15 @@ repository = {
          }
       }
    },
+   ["ab-conversion-test"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    ["ab-microsensor"] = {
       ["0.1.0-1"] = {
          {
@@ -264,6 +273,15 @@ repository = {
             arch = "rockspec"
          }, {
             arch = "all"
+         }
+      }
+   },
+   ["ab-sample-size-planner"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
          }
       }
    },
@@ -2768,6 +2786,15 @@ repository = {
          }
       },
       ["0.6.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["apip-plugins"] = {
+      ["0.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -7421,6 +7448,15 @@ repository = {
          }
       }
    },
+   ["bounce-rate-check"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    ["bplist-parser-lua"] = {
       ["0.1.0-1"] = {
          {
@@ -8529,12 +8565,12 @@ repository = {
       }
    },
    bytesview = {
-      ["0.0.1-1"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }
       },
-      ["0.0.1-2"] = {
+      ["1.0.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -8956,6 +8992,15 @@ repository = {
          }
       },
       ["2024.3.6.5-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["call-length-bands"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -12251,6 +12296,15 @@ repository = {
          }
       }
    },
+   ["click-to-open-rate"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    clickhouse = {
       ["1.0.0-1"] = {
          {
@@ -12990,6 +13044,15 @@ repository = {
          }
       },
       ["0.0.3-4"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["cohort-retention-table"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -15115,6 +15178,33 @@ repository = {
          }
       },
       ["0.3.0-2"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["consent-coverage-report"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["content-gap-finder"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["content-repurpose-ratio"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -27756,6 +27846,13 @@ repository = {
             arch = "src"
          }
       },
+      ["14.3.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["2.0.0-1"] = {
          {
             arch = "rockspec"
@@ -29583,6 +29680,15 @@ repository = {
          }
       }
    },
+   ["email-verification-summary"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    emaki = {
       ["0.1.0-1"] = {
          {
@@ -30470,7 +30576,21 @@ repository = {
             arch = "src"
          }
       },
+      ["0.9.29-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["0.9.3-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.9.30-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -55620,6 +55740,15 @@ repository = {
          }
       }
    },
+   ["keyword-gap-diff"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    kikgit = {
       ["1.0-1"] = {
          {
@@ -72722,6 +72851,24 @@ repository = {
          }
       }
    },
+   ["lead-round-robin"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["leaderboard-rank-change"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    ["lean.nvim"] = {
       ["1.0.0-1"] = {
          {
@@ -74843,6 +74990,24 @@ repository = {
    },
    list = {
       ["1.0-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["list-freshness-report"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["list-net-growth"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -87252,6 +87417,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.6.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["lua-reql"] = {
@@ -93538,6 +93710,13 @@ repository = {
          }
       },
       ["1.9.3-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.9.4-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -109631,6 +109810,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["1.1.2-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    luasoap = {
@@ -111077,6 +111263,13 @@ repository = {
    },
    luatable = {
       ["0.8.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.9.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -121123,6 +121316,15 @@ repository = {
          }
       },
       ["0.1.5-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["merge-survivor-picker"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -138307,6 +138509,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["oops.nvim"] = {
@@ -144466,6 +144675,13 @@ repository = {
          }
       }
    },
+   ["perforated.nvim"] = {
+      ["1.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      }
+   },
    perihelion = {
       ["0.10-1"] = {
          {
@@ -145301,6 +145517,13 @@ repository = {
             arch = "rockspec"
          }, {
             arch = "src"
+         }
+      }
+   },
+   ["personalized-song-gift"] = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
          }
       }
    },
@@ -147348,6 +147571,15 @@ repository = {
          }
       }
    },
+   ["pql-conversion-report"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    prailude = {
       ["0.0.0-1"] = {
          {
@@ -147773,6 +148005,15 @@ repository = {
    },
    profi = {
       ["1.3-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["programmatic-slug-builder"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -150709,6 +150950,15 @@ repository = {
          }
       }
    },
+   ["rate-limit-window-check"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    raven = {
       ["1.0-1"] = {
          {
@@ -152903,6 +153153,15 @@ repository = {
          }
       },
       ["2.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["retry-after-parser"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -163298,6 +163557,15 @@ repository = {
          }
       }
    },
+   ["signal-to-touch-lag"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    signalise = {
       ["1.0-0"] = {
          {
@@ -166842,6 +167110,11 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["3.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["stormpath-nginx"] = {
@@ -168723,6 +168996,15 @@ repository = {
          }
       },
       ["1.0.5-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["task-backlog-age-report"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }, {

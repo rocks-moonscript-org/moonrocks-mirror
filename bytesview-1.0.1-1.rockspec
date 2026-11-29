@@ -1,6 +1,6 @@
 rockspec_format = "3.1"
 package = "bytesview"
-version = "0.0.1-2"
+version = "1.0.1-1"
 
 description = {
 	summary = "Utilities around the bytesview protocols, for module-agnostic buffers",
@@ -16,7 +16,9 @@ metatable['bytesview:readonly'] = function(self) return lightuserdata_or_bytesvi
 This library is not necessary to work in these protocols.
 ]],
 	license = "MPL-2.0",
-	maintainer = "Taylor Richberger",
+	homepage = "https://forge.axfive.net/Taylor/bytesview",
+	issues_url = "https://forge.axfive.net/Taylor/bytesview/issues",
+	maintainer = "Taylor Richberger <taylor@axfive.net>",
 	labels = {
 		"protocol",
 		"api",
@@ -30,14 +32,24 @@ dependencies = {
 
 source = {
 	url = "git+https://forge.axfive.net/Taylor/bytesview.git",
-	tag = "v0.0.1",
+	tag = "v1.0.1",
 }
 
 build = {
 	type = "builtin",
 	modules = {
+		["bytesview.d"] = "lua/bytesview.d.lua",
 		bytesview = {
-			"src/bytesview.c",
+			sources = {
+				"src/bytesview.c",
+				"src/lua_bytesview.c",
+			},
+			libraries = {},
+			defines = {},
+			incdirs = {
+				"include",
+			},
+			libdirs = {},
 		},
 	},
 }
