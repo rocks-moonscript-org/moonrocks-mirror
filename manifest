@@ -2793,8 +2793,17 @@ repository = {
          }
       }
    },
+   ["apip-plugin-mtls-auth"] = {
+      ["1.0.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    ["apip-plugins"] = {
-      ["0.0.0-1"] = {
+      ["0.1.1-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -5167,6 +5176,33 @@ repository = {
          }
       }
    },
+   ["awesomewm-media-player-widget"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["awesomewm-memory-notifier"] = {
+      ["2.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["awesomewm-screenlock-plugin"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    awestore = {
       ["0.1.0-1"] = {
          {
@@ -6376,6 +6412,13 @@ repository = {
          }
       },
       ["0.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.2-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -8571,6 +8614,16 @@ repository = {
          }
       },
       ["1.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["1.0.2-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["1.0.3-1"] = {
          {
             arch = "rockspec"
          }
@@ -31668,6 +31721,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.50.0-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    eventemitter = {
@@ -43754,6 +43812,27 @@ repository = {
             arch = "src"
          }
       },
+      ["1.7.53-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.7.54-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.7.55-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["1.7.6-1"] = {
          {
             arch = "rockspec"
@@ -45892,6 +45971,11 @@ repository = {
          }
       },
       ["0.49.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.50.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -50687,6 +50771,13 @@ repository = {
       }
    },
    hotty = {
+      ["0.10.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["0.4.0-1"] = {
          {
             arch = "rockspec"
@@ -55400,6 +55491,11 @@ repository = {
          }
       },
       ["0.49.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.50.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -60490,6 +60586,15 @@ repository = {
          }
       }
    },
+   ["kong-plugin-datakit-log"] = {
+      ["0.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    ["kong-plugin-dbless-reload"] = {
       ["0.1.0-1"] = {
          {
@@ -63906,6 +64011,13 @@ repository = {
          }
       },
       ["0.8.7-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.9.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -124248,6 +124360,15 @@ repository = {
          }
       }
    },
+   minibusted = {
+      ["0.9.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    minicurses = {
       ["0.1-0"] = {
          {
@@ -133614,6 +133735,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["1.3.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["nginx-lua-waf"] = {
@@ -136886,6 +137014,15 @@ repository = {
       ["0.1.1-2"] = {
          {
             arch = "rockspec"
+         }
+      }
+   },
+   nvimble = {
+      ["0.18.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
          }
       }
    },
@@ -141334,6 +141471,13 @@ repository = {
          }
       },
       ["3.7.2-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["3.7.3-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -146354,6 +146498,23 @@ repository = {
             arch = "rockspec"
          }, {
             arch = "src"
+         }
+      }
+   },
+   piper = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.1.2-1"] = {
+         {
+            arch = "rockspec"
          }
       }
    },
@@ -162871,6 +163032,23 @@ repository = {
          }
       }
    },
+   shelly = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.1.2-1"] = {
+         {
+            arch = "rockspec"
+         }
+      }
+   },
    shelua = {
       ["1.0.0-1"] = {
          {
@@ -172093,10 +172271,24 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.6.2-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-mk"] = {
       ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.1-1"] = {
          {
             arch = "rockspec"
          }, {

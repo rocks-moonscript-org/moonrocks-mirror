@@ -6,15 +6,20 @@
 --
 -- This scm rockspec is the working copy. A release copies it to
 -- rockspecs/apip-plugins-X.Y.Z-1.rockspec with a fixed version and git tag,
--- then publishes that file. See README.md.
+-- then publishes that file. See docs/pdr/0004-bundle-and-publishing.md.
 
 rockspec_format = "3.0"
 package = "apip-plugins"
-version = "0.0.0-1"
+version = "0.1.1-1"
 
+-- luarocks installs as docs every README*, LICENSE*, COPYING* and *.md file in
+-- the build directory. source.dir points the build at rock/, which holds none,
+-- so the rock installs only its rockspec. (The path starts with the clone's
+-- directory name, which luarocks takes from the URL.)
 source = {
   url = "git+https://github.com/veecode-gateway/apip-plugins.git",
-  tag = "v0.0.0",
+  tag = "v0.1.1",
+  dir = "apip-plugins/rock",
 }
 
 description = {
@@ -26,8 +31,8 @@ description = {
 dependencies = {
   "lua >= 5.1",
   -- One line per plugin rock, exact version, with a comment on why it is in
-  -- the set or pinned there. Example:
-  -- "apip-plugin-mtls-auth == 1.0.0.1-1",  -- mTLS client auth (Enterprise-only in Kong)
+  -- the set or pinned there.
+  "apip-plugin-mtls-auth == 1.0.0.1-1",  -- mTLS client auth (Enterprise-only in Kong)
 }
 
 build = {
