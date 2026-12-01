@@ -1,0 +1,40 @@
+package = "apip-plugin-oidc"
+version = "1.4.0.1-1"
+supported_platforms = { "linux", "macosx" }
+
+source = {
+  url = "git+https://github.com/veecode-gateway/apip-plugin-oidc.git",
+  tag = "v1.4.0.1",
+}
+
+description = {
+  summary = "Kong Gateway plugin for OpenID Connect (apip-oidc)",
+  detailed = [[
+    apip-oidc makes Kong an OpenID Connect relying party (authorization code
+    flow with sessions) and validates bearer tokens by introspection or as
+    JWTs, on top of lua-resty-openidc. VeeCode APIP fork of
+    revomatico/kong-oidc (itself a fork of nokia/kong-oidc).
+  ]],
+  homepage = "https://github.com/veecode-gateway/apip-plugin-oidc",
+  license = "Apache-2.0",
+}
+
+dependencies = {
+  -- 1.8.0 is the newest release that works with the lua-resty-openssl and
+  -- lua-resty-session versions Kong 3.10 ships.
+  "lua-resty-openidc == 1.8.0-1",
+  -- Kong ships 0.2.3-0 (through lua-resty-gcp); any other version would add
+  -- a second copy next to it.
+  "lua-resty-jwt == 0.2.3-0",
+}
+
+build = {
+  type = "builtin",
+  modules = {
+    ["kong.plugins.apip-oidc.filter"] = "kong/plugins/apip-oidc/filter.lua",
+    ["kong.plugins.apip-oidc.handler"] = "kong/plugins/apip-oidc/handler.lua",
+    ["kong.plugins.apip-oidc.schema"] = "kong/plugins/apip-oidc/schema.lua",
+    ["kong.plugins.apip-oidc.session"] = "kong/plugins/apip-oidc/session.lua",
+    ["kong.plugins.apip-oidc.utils"] = "kong/plugins/apip-oidc/utils.lua",
+  },
+}
