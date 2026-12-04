@@ -2328,6 +2328,13 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.5.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    anyascii = {
@@ -28485,6 +28492,13 @@ repository = {
          }
       }
    },
+   dseams = {
+      ["2.16.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      }
+   },
    ["dt-anchor-tools"] = {
       ["0.1.0-1"] = {
          {
@@ -30915,6 +30929,13 @@ repository = {
          }
       },
       ["0.9.30-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.9.31-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -41519,6 +41540,13 @@ repository = {
          }
       },
       ["0.0.2783-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.0.2784-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -60274,6 +60302,13 @@ repository = {
          }
       },
       ["1.0.2-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.0.3-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -81720,6 +81755,36 @@ repository = {
          }
       }
    },
+   ["lua-chem"] = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.3.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.4.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    ["lua-circuit-breaker"] = {
       ["1.0.0-1"] = {
          {
@@ -91407,6 +91472,13 @@ repository = {
          }
       },
       ["3.2.7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["3.3.0-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -146948,6 +147020,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["piratetok-live-lua"] = {
@@ -148207,6 +148284,11 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["0.11.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["0.2.0-1"] = {
          {
             arch = "rockspec"
@@ -149115,6 +149197,11 @@ repository = {
             arch = "rockspec"
          }, {
             arch = "src"
+         }
+      },
+      ["6.6.2-1"] = {
+         {
+            arch = "rockspec"
          }
       }
    },
@@ -159568,6 +159655,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.1.6-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-bundle"] = {
@@ -159637,6 +159729,11 @@ repository = {
          }
       },
       ["3.4.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["3.4.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -159724,6 +159821,11 @@ repository = {
          }
       },
       ["0.5.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.5.2-1"] = {
          {
             arch = "rockspec"
          }
@@ -159899,6 +160001,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["8.0.2-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-fs"] = {
@@ -159966,6 +160073,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["2.7.1-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-http"] = {
@@ -160013,6 +160125,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["4.0.2-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-imap"] = {
@@ -160050,6 +160167,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.5.6-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-jwt"] = {
@@ -160084,6 +160206,16 @@ repository = {
          }
       },
       ["1.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["1.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["1.1.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -160225,6 +160357,11 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["23.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["6.0.1-1"] = {
          {
             arch = "rockspec"
@@ -160313,6 +160450,11 @@ repository = {
          }
       },
       ["8.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["8.0.2-1"] = {
          {
             arch = "rockspec"
          }
@@ -160468,6 +160610,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["4.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-make"] = {
@@ -160537,6 +160684,16 @@ repository = {
          }
       },
       ["13.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["13.2.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["13.2.2-1"] = {
          {
             arch = "rockspec"
          }
@@ -160823,6 +160980,11 @@ repository = {
       }
    },
    ["santoku-markdown"] = {
+      ["2.2.10-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["2.2.4-1"] = {
          {
             arch = "rockspec"
@@ -160974,6 +161136,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["7.0.4-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-migrate"] = {
@@ -160998,6 +161165,11 @@ repository = {
          }
       },
       ["0.1.3-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.1.4-1"] = {
          {
             arch = "rockspec"
          }
@@ -161068,6 +161240,16 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["3.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["3.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-mustache"] = {
@@ -161125,6 +161307,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["2.3.3-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-mysql"] = {
@@ -161164,6 +161351,11 @@ repository = {
          }
       },
       ["0.4.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.4.2-1"] = {
          {
             arch = "rockspec"
          }
@@ -161269,6 +161461,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["5.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-socket"] = {
@@ -161348,6 +161545,11 @@ repository = {
          }
       },
       ["6.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["6.0.2-1"] = {
          {
             arch = "rockspec"
          }
@@ -161508,6 +161710,16 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["9.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["9.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-sqlite-migrate"] = {
@@ -161542,6 +161754,11 @@ repository = {
          }
       },
       ["2.0.8-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["2.0.9-1"] = {
          {
             arch = "rockspec"
          }
@@ -161594,6 +161811,11 @@ repository = {
          }
       },
       ["3.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["3.2.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -161659,6 +161881,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["3.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-test-runner"] = {
@@ -161673,6 +161900,11 @@ repository = {
          }
       },
       ["2.0.12-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["2.0.13-1"] = {
          {
             arch = "rockspec"
          }
@@ -161738,6 +161970,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.2.2-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-web"] = {
@@ -161772,6 +162009,11 @@ repository = {
          }
       },
       ["13.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["13.2.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -161932,6 +162174,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.2.2-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-zlib"] = {
@@ -161961,6 +162208,11 @@ repository = {
          }
       },
       ["0.2.3-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.2.4-1"] = {
          {
             arch = "rockspec"
          }
@@ -163584,6 +163836,11 @@ repository = {
          }
       },
       ["0.1.3-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.2.0-1"] = {
          {
             arch = "rockspec"
          }
