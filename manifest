@@ -8877,6 +8877,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["2.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["c-lua-package"] = {
@@ -55737,6 +55742,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["1.6.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    jog = {
@@ -72544,6 +72556,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["1.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    latclient = {
@@ -82895,6 +82914,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.4.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["lua-cm-orb-pgsql"] = {
@@ -82934,6 +82960,13 @@ repository = {
          }
       },
       ["0.3.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.4.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -98696,6 +98729,13 @@ repository = {
    },
    ["lua-timescaledb"] = {
       ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -119758,6 +119798,11 @@ repository = {
             arch = "src"
          }
       },
+      ["0.13.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["0.2.0-1"] = {
          {
             arch = "rockspec"
@@ -123094,6 +123139,11 @@ repository = {
          }
       },
       ["0.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.1.2-1"] = {
          {
             arch = "rockspec"
          }
@@ -135254,6 +135304,18 @@ repository = {
             arch = "rockspec"
          }, {
             arch = "src"
+         }
+      }
+   },
+   nextssl = {
+      ["0.0.2-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.0.3-1"] = {
+         {
+            arch = "rockspec"
          }
       }
    },
@@ -161238,6 +161300,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["7.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-brotli"] = {
@@ -161478,6 +161545,11 @@ repository = {
    },
    ["santoku-cli"] = {
       ["10.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["10.1.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -162097,6 +162169,11 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["28.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["6.0.1-1"] = {
          {
             arch = "rockspec"
@@ -162120,6 +162197,11 @@ repository = {
    },
    ["santoku-learn-llama"] = {
       ["10.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["10.0.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -162529,6 +162611,16 @@ repository = {
          }
       },
       ["15.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["15.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["15.1.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -163390,6 +163482,11 @@ repository = {
          }
       },
       ["8.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["8.1.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -170159,6 +170256,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["4.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["stormpath-nginx"] = {
@@ -175256,6 +175358,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.6.7-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-browser"] = {
@@ -175281,6 +175390,13 @@ repository = {
          }
       },
       ["0.6.6-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.6.7-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -175323,6 +175439,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.3.3-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-cui-browser"] = {
@@ -175360,6 +175483,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.3.3-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-gpu"] = {
@@ -175376,6 +175506,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-gpu-browser"] = {
@@ -175387,6 +175524,13 @@ repository = {
          }
       },
       ["0.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
          {
             arch = "rockspec"
          }, {
