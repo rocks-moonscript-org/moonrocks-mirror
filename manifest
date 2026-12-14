@@ -12098,6 +12098,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.9.3-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    civ = {
@@ -28873,6 +28880,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.6.0-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    dumbluaparser = {
@@ -41731,6 +41743,13 @@ repository = {
             arch = "src"
          }
       },
+      ["0.0.2791-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["0.0.769-1"] = {
          {
             arch = "rockspec"
@@ -50072,6 +50091,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-cli"] = {
@@ -50088,6 +50128,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-config"] = {
@@ -50099,6 +50160,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50122,6 +50204,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50157,6 +50260,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-doc"] = {
@@ -50173,6 +50297,51 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
       }
    },
    ["hecate-http"] = {
@@ -50188,6 +50357,51 @@ repository = {
             arch = "rockspec"
          }, {
             arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
          }
       }
    },
@@ -50218,6 +50432,51 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
       }
    },
    ["hecate-kernel"] = {
@@ -50229,6 +50488,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50250,6 +50530,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-migration"] = {
@@ -50261,6 +50562,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50282,6 +50604,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-mysql"] = {
@@ -50293,6 +50636,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50320,6 +50684,51 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }, {
+            arch = "linux-aarch64"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "win32-x86_64"
+         }
       }
    },
    ["hecate-openapi"] = {
@@ -50331,6 +50740,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50352,6 +50782,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-postgresql"] = {
@@ -50363,6 +50814,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50391,6 +50863,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-reactor"] = {
@@ -50402,6 +50895,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50423,6 +50937,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-router"] = {
@@ -50434,6 +50969,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50455,6 +51011,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-security"] = {
@@ -50466,6 +51043,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50487,6 +51085,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-sqlite"] = {
@@ -50498,6 +51117,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50519,6 +51159,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-template"] = {
@@ -50530,6 +51191,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50551,6 +51233,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hecate-unicode"] = {
@@ -50562,6 +51265,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -50587,6 +51311,27 @@ repository = {
          }
       },
       ["0.1.0rc5-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc6-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc7-0"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.0rc8-0"] = {
          {
             arch = "rockspec"
          }, {
@@ -51839,6 +52584,13 @@ repository = {
          }
       },
       ["0.12.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.12.1-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -59282,6 +60034,13 @@ repository = {
             arch = "src"
          }
       },
+      ["1.20.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["1.6.0.1-1"] = {
          {
             arch = "rockspec"
@@ -60938,6 +61697,11 @@ repository = {
          }
       },
       ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["1.0.1-2"] = {
          {
             arch = "rockspec"
          }
@@ -86268,6 +87032,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["1.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["lua-long-polling"] = {
@@ -89963,6 +90734,27 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["1.0.3-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.0.4-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.0.5-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["lua-resty-casbin"] = {
@@ -90608,6 +91400,13 @@ repository = {
    },
    ["lua-resty-ecscrm"] = {
       ["0.5.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.5.0-2"] = {
          {
             arch = "rockspec"
          }, {
@@ -91313,6 +92112,13 @@ repository = {
       ["2.3.3.4-1"] = {
          {
             arch = "rockspec"
+         }
+      },
+      ["2.3.3.5-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
          }
       }
    },
@@ -93337,6 +94143,20 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.2-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["lua-resty-macaroons"] = {
@@ -94131,6 +94951,13 @@ repository = {
          }
       },
       ["1.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.2.1-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -118518,6 +119345,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.55.7-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["lux.nvim"] = {
@@ -119657,6 +120489,13 @@ repository = {
          }
       },
       ["3.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["3.2.1-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -139569,6 +140408,13 @@ repository = {
          }
       }
    },
+   ["ocr-table-validator"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      }
+   },
    ocsg = {
       ["0.1.0-0"] = {
          {
@@ -142062,6 +142908,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["2.1.6-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["org.conman.env"] = {
@@ -143268,6 +144121,13 @@ repository = {
          }
       },
       ["3.12.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["3.12.1-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -145875,6 +146735,13 @@ repository = {
          }
       },
       ["1.5.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.6.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -149889,6 +150756,11 @@ repository = {
          }
       },
       ["0.13.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.14.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -160759,6 +161631,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["9.2.4-2"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ruvalid = {
@@ -162174,6 +163051,11 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["29.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["6.0.1-1"] = {
          {
             arch = "rockspec"
@@ -162202,6 +163084,11 @@ repository = {
          }
       },
       ["10.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["10.0.2-1"] = {
          {
             arch = "rockspec"
          }
@@ -162625,6 +163512,11 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["15.1.2-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["5.7.2-1"] = {
          {
             arch = "rockspec"
@@ -162955,6 +163847,11 @@ repository = {
    },
    ["santoku-matrix"] = {
       ["10.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["10.1.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -175446,6 +176343,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.4.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-cui-browser"] = {
@@ -175490,6 +176394,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.4.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-gpu"] = {
@@ -175513,6 +176424,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-gpu-browser"] = {
@@ -175531,6 +176449,13 @@ repository = {
          }
       },
       ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.1-1"] = {
          {
             arch = "rockspec"
          }, {
