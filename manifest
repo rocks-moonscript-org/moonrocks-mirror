@@ -6961,6 +6961,20 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.6.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.7.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    bintrees = {
@@ -11165,6 +11179,20 @@ repository = {
          }
       },
       ["1.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["1.3.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -15751,6 +15779,15 @@ repository = {
          }
       },
       ["1.2-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["control4-harness"] = {
+      ["1.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -29025,6 +29062,15 @@ repository = {
          }
       }
    },
+   duckpanel = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    ["duet.nvim"] = {
       ["0.1.0-1"] = {
          {
@@ -31337,6 +31383,13 @@ repository = {
             arch = "src"
          }
       },
+      ["0.9.44-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["0.9.5-1"] = {
          {
             arch = "rockspec"
@@ -32449,6 +32502,16 @@ repository = {
          }
       },
       ["0.57.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.58.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.58.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -44626,6 +44689,13 @@ repository = {
             arch = "src"
          }
       },
+      ["1.7.58-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["1.7.6-1"] = {
          {
             arch = "rockspec"
@@ -44842,6 +44912,11 @@ repository = {
             arch = "rockspec"
          }, {
             arch = "src"
+         }
+      },
+      ["0.8.3-1"] = {
+         {
+            arch = "rockspec"
          }
       }
    },
@@ -46848,6 +46923,16 @@ repository = {
          }
       },
       ["0.57.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.58.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.58.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -52955,6 +53040,27 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.2-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["hook0-client"] = {
@@ -57095,6 +57201,13 @@ repository = {
          }
       }
    },
+   ["japan-concert-venues"] = {
+      ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      }
+   },
    ["java-tools.nvim"] = {
       ["0.1.0-1"] = {
          {
@@ -58307,6 +58420,16 @@ repository = {
          }
       },
       ["0.57.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.58.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.58.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -62066,6 +62189,13 @@ repository = {
          }
       },
       ["2.3.6.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["2.3.7.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -163619,6 +163749,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.9.0-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["santoku-cli"] = {
@@ -164784,6 +164919,11 @@ repository = {
          }
       },
       ["15.3.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["15.4.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -166342,6 +166482,11 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["14.10.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["14.2.0-1"] = {
          {
             arch = "rockspec"
@@ -166403,6 +166548,21 @@ repository = {
          }
       },
       ["14.7.3-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["14.7.4-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["14.8.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["14.9.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -177742,6 +177902,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.7.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-browser"] = {
@@ -177774,6 +177941,13 @@ repository = {
          }
       },
       ["0.6.7-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.7.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -177830,6 +178004,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.5.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-cui-browser"] = {
@@ -177881,6 +178062,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.5.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-gpu"] = {
@@ -177906,6 +178094,13 @@ repository = {
          }
       },
       ["0.2.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.3.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -177941,6 +178136,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.3.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["titan-mk"] = {
@@ -177952,6 +178154,13 @@ repository = {
          }
       },
       ["0.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -270193,6 +270402,13 @@ repository = {
          }
       },
       ["0.34.4-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.34.5-1"] = {
          {
             arch = "rockspec"
          }, {
