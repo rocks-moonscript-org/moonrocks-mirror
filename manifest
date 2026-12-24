@@ -5607,6 +5607,13 @@ repository = {
          }
       }
    },
+   ["bandsaw-tpi-guide"] = {
+      ["1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      }
+   },
    ["barcodes.sile"] = {
       ["1.0.0-1"] = {
          {
@@ -6705,6 +6712,10 @@ repository = {
             arch = "linux-x86_64"
          }, {
             arch = "android-aarch64"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "android-x86_64"
          }
       }
    },
@@ -28845,6 +28856,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["2.20.1-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["dt-anchor-tools"] = {
@@ -29143,6 +29159,11 @@ repository = {
          }
       },
       ["0.8.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.9.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -31439,6 +31460,20 @@ repository = {
             arch = "src"
          }
       },
+      ["0.9.47-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.9.48-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["0.9.5-1"] = {
          {
             arch = "rockspec"
@@ -31544,6 +31579,11 @@ repository = {
          }
       },
       ["0.6.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.7.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -46434,15 +46474,6 @@ repository = {
       }
    },
    ["graphics-pln"] = {
-      ["2024.6.19-1"] = {
-         {
-            arch = "rockspec"
-         }, {
-            arch = "all"
-         }, {
-            arch = "src"
-         }
-      },
       ["2024.6.19-2"] = {
          {
             arch = "rockspec"
@@ -46700,6 +46731,13 @@ repository = {
          }
       },
       ["2.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["2.2.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -53657,6 +53695,13 @@ repository = {
             arch = "src"
          }
       },
+      ["0.13.2-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["0.4.0-1"] = {
          {
             arch = "rockspec"
@@ -53716,6 +53761,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.6.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["howlscript-moon-convert"] = {
@@ -53727,6 +53779,13 @@ repository = {
          }
       },
       ["0.5.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.6.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -63232,6 +63291,22 @@ repository = {
          }
       },
       ["1.0.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["kong-plugin-backend-guard"] = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.1-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -77041,6 +77116,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.15.0-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["libcidr-ffi"] = {
@@ -77655,6 +77735,8 @@ repository = {
             arch = "src"
          }, {
             arch = "all"
+         }, {
+            arch = "linux-x86_64"
          }
       }
    },
@@ -89831,6 +89913,13 @@ repository = {
             arch = "src"
          }
       },
+      ["0.28.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["0.6.0-1"] = {
          {
             arch = "rockspec"
@@ -92011,6 +92100,11 @@ repository = {
    },
    ["lua-resty-coraza-waf"] = {
       ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.1.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -105761,6 +105855,27 @@ repository = {
             arch = "linux-x86_64"
          }, {
             arch = "macosx-aarch64"
+         }, {
+            arch = "android-x86_64"
+         }, {
+            arch = "android-aarch64"
+         }, {
+            arch = "linux-aarch64"
+         }
+      },
+      ["1.27.12-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "android-x86_64"
+         }, {
+            arch = "android-aarch64"
+         }, {
+            arch = "macosx-aarch64"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "linux-x86_64"
          }
       },
       ["1.27.5-1"] = {
@@ -107166,6 +107281,8 @@ repository = {
             arch = "all"
          }, {
             arch = "src"
+         }, {
+            arch = "linux-x86_64"
          }
       },
       ["0.3.3-1"] = {
@@ -109480,6 +109597,13 @@ repository = {
          }
       },
       ["4.32.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["4.33.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -114570,6 +114694,8 @@ repository = {
             arch = "src"
          }, {
             arch = "all"
+         }, {
+            arch = "linux-x86_64"
          }
       },
       ["0.3.3-1"] = {
@@ -114753,6 +114879,8 @@ repository = {
             arch = "src"
          }, {
             arch = "all"
+         }, {
+            arch = "linux-x86_64"
          }
       },
       ["0.3.3-1"] = {
@@ -115265,6 +115393,13 @@ repository = {
          }
       },
       ["0.138.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.139.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -123108,6 +123243,10 @@ repository = {
             arch = "linux-x86_64"
          }, {
             arch = "android-aarch64"
+         }, {
+            arch = "linux-aarch64"
+         }, {
+            arch = "android-x86_64"
          }
       }
    },
@@ -123497,6 +123636,11 @@ repository = {
             arch = "rockspec"
          }, {
             arch = "src"
+         }
+      },
+      ["2.3.0-1"] = {
+         {
+            arch = "rockspec"
          }
       }
    },
@@ -152086,6 +152230,11 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["0.21.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["0.3.0-1"] = {
          {
             arch = "rockspec"
@@ -159198,6 +159347,24 @@ repository = {
          }
       }
    },
+   ["rocks-dir"] = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["rocks-fs"] = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    ["rocks-git.nvim"] = {
       ["1.0.0-1"] = {
          {
@@ -159496,6 +159663,15 @@ repository = {
          }
       },
       ["1.2.2-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["rocks-patch"] = {
+      ["0.1.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -164507,6 +164683,11 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["32.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["6.0.1-1"] = {
          {
             arch = "rockspec"
@@ -164555,6 +164736,11 @@ repository = {
          }
       },
       ["10.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["10.1.2-1"] = {
          {
             arch = "rockspec"
          }
@@ -165033,6 +165219,11 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["15.6.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["5.7.2-1"] = {
          {
             arch = "rockspec"
@@ -165361,6 +165552,11 @@ repository = {
          }
       },
       ["3.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["3.2.0-1"] = {
          {
             arch = "rockspec"
          }
@@ -166702,6 +166898,21 @@ repository = {
             arch = "rockspec"
          }
       },
+      ["15.2.2-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["15.2.3-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["16.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
       ["2.3.7-1"] = {
          {
             arch = "rockspec"
@@ -166932,6 +167143,11 @@ repository = {
             arch = "rockspec"
          }, {
             arch = "src"
+         }
+      },
+      ["2.0-0"] = {
+         {
+            arch = "rockspec"
          }
       },
       ["beta-1"] = {
@@ -172036,6 +172252,15 @@ repository = {
          }
       }
    },
+   ["stablecoin-hot-submit"] = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    stacktraceplus = {
       ["0.1.0-1"] = {
          {
@@ -175927,6 +176152,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["3.3.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["tensorflow-lua-addons"] = {
@@ -175980,6 +176212,13 @@ repository = {
          }
       },
       ["0.22.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.23.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -177007,6 +177246,8 @@ repository = {
             arch = "src"
          }, {
             arch = "all"
+         }, {
+            arch = "linux-x86_64"
          }
       }
    },
@@ -178100,6 +178341,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.7.2-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["titan-browser"] = {
@@ -178146,6 +178392,11 @@ repository = {
          }
       },
       ["0.7.1-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.7.2-1"] = {
          {
             arch = "rockspec"
          }
