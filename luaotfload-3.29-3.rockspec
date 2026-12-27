@@ -1,6 +1,6 @@
 local git_ref = 'v3.29'
 local modrev = git_ref:gsub('v', '')
-local specrev = '2'
+local specrev = '3'
 
 local repo_url = 'https://github.com/latex3/luaotfload'
 
@@ -48,6 +48,19 @@ build = {
 
  --[[doc--
 ]],
+    ["fix-kpse.diff"] = [=[
+--- old/src/luaotfload-tool.lua
++++ new/src/luaotfload-tool.lua
+@@ -43,7 +43,7 @@ see the luaotfload documentation for more info. Report bugs to
+
+ --doc]]--
+
+-kpse.set_program_name "luatex"
++kpse.set_program_name "luahbtex"
+
+ local iowrite         = io.write
+ local kpsefind_file   = kpse.find_file
+]=],
 },
   variables = {
     GITHUB_REF_TYPE = 'tag',

@@ -1,9 +1,9 @@
 package = 'lua-LIVR'
-version = '0.11.0-1'
+version = '0.11.1-1'
 source = {
-    url = 'https://framagit.org/fperrad/lua-LIVR/raw/releases/lua-livr-0.11.0.tar.gz',
-    md5 = '5a10a6b03bba60ddd98d8ab2f95c56a3',
-    dir = 'lua-LIVR-0.11.0',
+    url = 'https://framagit.org/fperrad/lua-LIVR/raw/releases/lua-livr-0.11.1.tar.gz',
+    md5 = '800e53a0fb81fe4b65433844b4e69301',
+    dir = 'lua-LIVR-0.11.1',
 }
 description = {
     summary = "Lightweight validator supporting Language Independent Validation Rules Specification (LIVR)",
