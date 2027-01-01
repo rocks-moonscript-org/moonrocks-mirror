@@ -22775,10 +22775,24 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["diver-comms"] = {
       ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -22793,10 +22807,24 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["diver-dap"] = {
       ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -22811,9 +22839,32 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["diver-games"] = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["diver-launcher"] = {
       ["0.1.0-1"] = {
          {
             arch = "rockspec"
@@ -22829,10 +22880,40 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
+   ["diver-project"] = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["diver-research"] = {
       ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -22847,10 +22928,24 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["0.2.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["diver-utils"] = {
       ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -29249,6 +29344,13 @@ repository = {
    },
    duckpanel = {
       ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.2.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -42386,6 +42488,13 @@ repository = {
          }
       },
       ["0.0.2796-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.0.2799-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -77070,6 +77179,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["13.72.1-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    lexpect = {
@@ -91211,6 +91325,13 @@ repository = {
             arch = "src"
          }
       },
+      ["0.17.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["0.2.0-1"] = {
          {
             arch = "rockspec"
@@ -102233,6 +102354,13 @@ repository = {
          }
       },
       ["1.0.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["2.0.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -117147,6 +117275,13 @@ repository = {
          }
       },
       ["0.3.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.4.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -138644,6 +138779,15 @@ repository = {
          }
       }
    },
+   nibbles = {
+      ["1.0.0alpha-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    nibiru = {
       ["0.1-1"] = {
          {
@@ -147965,6 +148109,22 @@ repository = {
          }
       }
    },
+   ["panto-panels"] = {
+      ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      }
+   },
    ["panto-popular-themes"] = {
       ["0.1.0-1"] = {
          {
@@ -148085,6 +148245,13 @@ repository = {
          }
       },
       ["0.16.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.17.0-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -151048,6 +151215,13 @@ repository = {
             arch = "src"
          }
       },
+      ["1.19.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
       ["1.2.0-1"] = {
          {
             arch = "rockspec"
@@ -153073,6 +153247,16 @@ repository = {
          }
       },
       ["0.23.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.24.0-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.24.1-1"] = {
          {
             arch = "rockspec"
          }
@@ -170562,6 +170746,13 @@ repository = {
          }, {
             arch = "src"
          }
+      },
+      ["1.7.1-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
       }
    },
    ["simple-assert"] = {
@@ -171724,6 +171915,13 @@ repository = {
    },
    snowmoon = {
       ["0.1.0-1"] = {
+         {
+            arch = "rockspec"
+         }, {
+            arch = "src"
+         }
+      },
+      ["0.1.1-1"] = {
          {
             arch = "rockspec"
          }, {
@@ -179363,6 +179561,11 @@ repository = {
          {
             arch = "rockspec"
          }
+      },
+      ["0.7.5-1"] = {
+         {
+            arch = "rockspec"
+         }
       }
    },
    ["titan-browser"] = {
@@ -179424,6 +179627,11 @@ repository = {
          }
       },
       ["0.7.4-1"] = {
+         {
+            arch = "rockspec"
+         }
+      },
+      ["0.7.5-1"] = {
          {
             arch = "rockspec"
          }
